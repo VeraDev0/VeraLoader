@@ -35,3 +35,7 @@ Because the proxy is a plain `version.dll` next to the executables, it also gets
 ## Building
 
 Open `VeraLoader.slnx` in Visual Studio (v145 toolset, MASM build customization), select `Release | x64` and build. The output is `version.dll`.
+
+## AI disclosure
+
+This repository (the code, project files, and this README) was made entirely by Claude Sonnet 5.5.
